@@ -1,1 +1,2 @@
-# Vr-mobile-android
+# PhoneQuest VR
+Early experimental Samsung Galaxy A51 phone-VR prototype. It duplicates the rear-camera feed side-by-side and detects thumb/index pinch with MediaPipe. The pinch is currently an on-screen status indicator, not yet a full UI click system. It is not a Meta Quest replacement; both eyes receive the same camera image (no stereo depth reconstruction). Requires a VR holder that leaves the rear camera uncovered and clear camera visibility of the hand. The GitHub Actions workflow builds a debug APK and uploads it as an artifact.
